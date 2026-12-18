@@ -132,11 +132,21 @@ a {
   padding: 3rem 1.5rem 1.8rem;
 }
 
-.publication-title {
+.publication .publication-title {
+  margin-bottom: 0.65rem;
   font-family: var(--display-font);
   font-size: clamp(0.9375rem, 4.8vw, 3rem);
   line-height: 1.12;
   white-space: nowrap;
+}
+
+.publication-venue {
+  margin-bottom: 1.15rem;
+  color: var(--accent);
+  font-family: var(--display-font);
+  font-size: clamp(1rem, 2vw, 1.375rem);
+  font-weight: 600;
+  line-height: 1.35;
 }
 
 .publication-authors {
@@ -444,8 +454,13 @@ sup {
     font-size: 1.0625rem;
   }
 
-  .publication-title {
+  .publication .publication-title {
+    margin-bottom: 0.5rem;
     letter-spacing: -0.04em;
+  }
+
+  .publication-venue {
+    margin-bottom: 0.95rem;
   }
 
   .research-section {
